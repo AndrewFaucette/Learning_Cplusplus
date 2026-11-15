@@ -1,4 +1,4 @@
-# Project Title (Update)
+# C++ Media Player
 
 An app that simulates a music player.
 
