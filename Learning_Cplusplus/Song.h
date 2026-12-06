@@ -12,7 +12,8 @@ private:
 public:
 	Song();
 	Song(std::string aTitle, std::string aArtist, std::string aAlbum, double aDuration);
-	std::string getTitle();
-	void play();
+	std::string GetTitle();
+	void Play();
+	void Display();
 };
 
